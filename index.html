@@ -53,6 +53,8 @@
   .nav-links{display:flex;gap:30px;align-items:center}
   .nav-links a{font-size:.95rem;color:var(--ink-soft);transition:color .2s}
   .nav-links a:hover{color:var(--green)}
+  .nav-links a.btn{color:#fff}
+  .nav-links a.btn:hover{color:#fff}
   .btn{
     display:inline-flex;align-items:center;gap:9px;background:var(--green);color:#fff;
     padding:12px 22px;border-radius:999px;font-weight:600;font-size:.95rem;
@@ -202,7 +204,7 @@
     <a href="#inicio" class="brand"><span class="dot"></span> Claudia Pérez González</a>
     <button class="nav-toggle" aria-label="Menú" id="navToggle">☰</button>
     <nav class="nav-links" id="navLinks">
-      <a href="#enfoque">Enfoque</a>
+      <a href="#servicios">Servicios</a>
       <a href="#equipo">Equipo</a>
       <a href="#areas">Áreas</a>
       <a href="#valores">Valores</a>
@@ -288,6 +290,37 @@
         <h3>Equipo multidisciplinario</h3>
         <p>Psicólogos y psiquiatría trabajando en conjunto, para poder acompañarte en cada etapa del proceso.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios" style="background:var(--bg-2)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Servicios</span>
+      <h2>Tres formas de acompañarte</h2>
+      <p class="lead">Cada servicio tiene su propia página con toda la información. Elige el que buscas o escríbenos y te orientamos.</p>
+    </div>
+    <div class="approach-grid">
+      <a href="/terapia-individual" class="feature reveal" style="display:block">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg></div>
+        <h3>Terapia individual</h3>
+        <p>Ansiedad, depresión, estrés, duelo y autoestima. Un proceso a tu ritmo, online o presencial.</p>
+        <span style="color:var(--green);font-weight:600;font-size:.92rem;display:inline-flex;align-items:center;gap:6px;margin-top:14px">Ver más <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a href="/terapia-de-pareja" class="feature reveal" style="display:block">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></div>
+        <h3>Terapia de pareja</h3>
+        <p>Mejorar la comunicación, resolver conflictos y reconectar, con acompañamiento neutral para ambos.</p>
+        <span style="color:var(--green);font-weight:600;font-size:.92rem;display:inline-flex;align-items:center;gap:6px;margin-top:14px">Ver más <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a href="/hipnosis-clinica" class="feature reveal" style="display:block">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>Hipnosis clínica</h3>
+        <p>Herramienta terapéutica para ansiedad, estrés, insomnio y hábitos, dentro de un proceso serio.</p>
+        <span style="color:var(--green);font-weight:600;font-size:.92rem;display:inline-flex;align-items:center;gap:6px;margin-top:14px">Ver más <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
     </div>
   </div>
 </section>
@@ -467,12 +500,12 @@
         <p style="color:#9aa393;max-width:34ch">Consulta psicológica en Santiago. Terapia individual, de pareja e hipnosis clínica, online y presencial.</p>
       </div>
       <div>
-        <h4>Navegación</h4>
-        <a href="#enfoque">Enfoque</a>
+        <h4>Servicios</h4>
+        <a href="/terapia-individual">Terapia individual</a>
+        <a href="/terapia-de-pareja">Terapia de pareja</a>
+        <a href="/hipnosis-clinica">Hipnosis clínica</a>
         <a href="#equipo">Equipo</a>
-        <a href="#areas">Áreas de atención</a>
         <a href="#valores">Valores</a>
-        <a href="#contacto">Contacto</a>
       </div>
       <div>
         <h4>Contacto</h4>
